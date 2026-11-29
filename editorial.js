@@ -729,9 +729,9 @@ window.ED = {
     }
   },
   "manta|2": {
-    syn: "Fernando Pico es abogado y magíster en Derecho Procesal y Constitucional. Fue concejal de Manta entre 2014 y 2019. Llega con las listas 1-8-61-63, Somos Manabas, y propone «Agua Manta 24/7».",
+    syn: "Fernando Pico declara en su hoja de vida ser abogado y magíster en Derecho; en la Senescyt no se encontró registro de esos títulos. Fue concejal de Manta entre 2014 y 2019. Llega con las listas 1-8-61-63, Somos Manabas, y propone «Agua Manta 24/7».",
     eps: {
-      origen: { t: "El abogado", k: "¿Quién es antes de la política?", d: "Derecho y ciencias políticas." },
+      origen: { t: "El abogado", k: "¿Quién es antes de la política?", d: "Lo que declara y lo que consta en el registro." },
       tray: { t: "Concejal", k: "¿Qué ha hecho?", d: "El Concejo y una afirmación verificada del debate." },
       exp: { t: "Listas 1-8-61-63", k: "¿Cómo llega a esta candidatura?", d: "Somos Manabas y el agua 24/7. Al final, los registros públicos." }
     }
