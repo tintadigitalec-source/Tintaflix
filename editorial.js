@@ -729,9 +729,9 @@ window.ED = {
     }
   },
   "manta|2": {
-    syn: "Fernando Pico fue concejal de Manta entre 2014 y 2019. No registra títulos universitarios. Llega con las listas 1-8-61-63, Somos Manabas, y propone «Agua Manta 24/7».",
+    syn: "Fernando Pico es abogado y magíster en Derecho Procesal y Constitucional. Fue concejal de Manta entre 2014 y 2019. Llega con las listas 1-8-61-63, Somos Manabas, y propone «Agua Manta 24/7».",
     eps: {
-      origen: { t: "Sin títulos registrados", k: "¿Quién es antes de la política?", d: "Lo que consta en el registro." },
+      origen: { t: "El abogado", k: "¿Quién es antes de la política?", d: "Derecho y ciencias políticas." },
       tray: { t: "Concejal", k: "¿Qué ha hecho?", d: "El Concejo y una afirmación verificada del debate." },
       exp: { t: "Listas 1-8-61-63", k: "¿Cómo llega a esta candidatura?", d: "Somos Manabas y el agua 24/7. Al final, los registros públicos." }
     }
@@ -761,7 +761,7 @@ window.ED = {
     }
   },
   "manta|6": {
-    syn: "Bosco Vera es licenciado en Comunicación y magíster en Ciencia Política. Fue concejal y subdirector de Gestión Patrimonial del Municipio de Manta. Llega con las listas 2-17, Por el Común.",
+    syn: "Bosco Vera es abogado, licenciado en Comunicación y máster en Ciencia Política y Gestión Pública. Fue concejal y subdirector de Gestión Patrimonial del Municipio de Manta. Llega con las listas 2-17, Por el Común.",
     eps: {
       origen: { t: "El comunicador", k: "¿Quién es antes de la política?", d: "Comunicación y ciencia política." },
       tray: { t: "En el Municipio", k: "¿Qué ha hecho?", d: "El Concejo, la administración y una afirmación verificada." },

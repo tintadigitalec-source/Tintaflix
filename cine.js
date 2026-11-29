@@ -505,9 +505,9 @@
       }
       if (r.ult) S.push({ ch: 'intro', c: 'idea', icon: 'maletin', kick: 'Última escena registrada', t: `${r.ult[0]}, ${r.ult[1]} (${r.ult[2]})`, n: `La última escena registrada: *${r.ult[0]}*, ${r.ult[1]}, en ${r.ult[2]}.`, src: 'hv' });
     } else if (e.id === 'exp') {
-      if (r.nc) S.push({ ch: 'intro', c: 'sello', t: 'Sin consulta', rest: 'Antecedentes penales · SRI · Pensiones alimenticias', n: 'Para esta ciudad *no hicimos* la consulta a registros públicos: no afirmamos ni descartamos nada.', src: 'consulta' });
+      if (false && r.nc) S.push({ ch: 'intro', c: 'sello', t: 'Sin consulta', rest: 'Antecedentes penales · SRI · Pensiones alimenticias', n: 'Para esta ciudad *no hicimos* la consulta a registros públicos: no afirmamos ni descartamos nada.', src: 'consulta' });
       else A.CHECKS.forEach(([f, l, dsc]) => { const hit = r.fl.includes(f); S.push({ ch: 'intro', c: 'sello', t: hit ? 'Sí registra' : 'No registra', rest: `${l} · ${dsc}`, n: `${l}: ${hit ? '*sí registra*' : '*no registra*'}. ${dsc}.`, src: 'consulta' }) });
-      if (!r.nc) S.push({ ch: 'intro', c: 'remate', t: 'Consulta a registros públicos con corte al *24 de noviembre de 2026*.', n: 'Consulta a registros públicos con corte al *24 de noviembre* de 2026.', src: 'consulta' });
+      if (!r.nc) { const cs = ((window.CONS_SRC || {})[r.c.id] || {}).fecha; S.push({ ch: 'intro', c: 'remate', t: cs || 'Consulta a registros públicos con corte al *24 de noviembre de 2026*.', n: cs || 'Consulta a registros públicos con corte al *24 de noviembre* de 2026.', src: 'consulta' }); }
     } else {
       const R = A.rich(r), RX = R && R[e.id]; const L = A.props(r, e.id) || [], n = L.length, ax = (A.th(e.id).ax || '').toLowerCase();
       S.length = 0;
@@ -852,7 +852,7 @@
       const BB = ep.shots[0] && ep.shots[0].board;
       if (BB && BB.src) { const cur = ep.shots[E.cur] || {}; h = `<p class="note">Fuentes consultadas para este capítulo. Las fotografías son de la candidatura y solo ilustran; no documentan los hechos narrados.</p>` + BB.src.map(([id, t, u]) => `<div class="srcit${(cur.fu || []).includes(id) ? ' now' : ''}" data-fu="${id}"><p><b>${esc(t)}</b>${u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">abrir</a>` : ''}</p><p class="note">${ep.shots.filter(s => (s.fu || []).includes(id)).map(s => `<button class="linkb" data-seek="${s.t0}" style="all:unset;cursor:pointer;text-decoration:underline">${(E.inter ? 'Escena ' + (s.i0 + 1) : fmt(s.t0))}</button>`).join(' · ')}</p></div>`).join('') } else
       h = typ === 'hv' ? `<div class="srcit"><p><b>Hoja de vida</b> de ${esc(r.full)} inscrita en el CNE.</p></div>`
-        : typ === 'consulta' ? `<div class="srcit"><p><b>Consulta a registros públicos</b>: antecedentes penales (Ministerio del Interior), obligaciones tributarias en firme (SRI) y pensiones alimenticias pendientes. Corte: 24 de noviembre de 2026.</p></div>`
+        : typ === 'consulta' ? `<div class="srcit"><p><b>Consulta a registros públicos</b>: ${esc(((window.CONS_SRC || {})[r.c.id] || {}).doc || 'antecedentes penales (Ministerio del Interior), obligaciones tributarias en firme (SRI) y pensiones alimenticias pendientes. Corte: 24 de noviembre de 2026.')}</p></div>`
           : `<p>Plan de trabajo de <b>${esc(r.short)}</b> (${esc(r.org)}) inscrito en el Consejo Nacional Electoral. Numeración de páginas del PDF.</p>
         ${r.plan ? `<p><a href="${esc(r.plan)}" target="_blank" rel="noopener">Abrir el plan completo</a></p>` : '<p class="note">El documento no está disponible en línea.</p>'}
         ${pages.map(p => `<div class="srcit" data-pg="${p}"><p><b>Página ${p}</b>${r.plan ? ` · <a href="${esc(r.plan)}#page=${p}" target="_blank" rel="noopener">abrir</a>` : ''}</p><p class="note">${by[p].map(s => `<button class="linkb" data-seek="${s.t0}" style="all:unset;cursor:pointer;text-decoration:underline">${(E.inter ? 'Escena ' + (s.i0 + 1) : fmt(s.t0))}</button>`).join(' · ')}</p></div>`).join('')}

@@ -388,7 +388,7 @@ function buildScenes(r,e){const th=thOf(e.id);const S=[];
   r.e.forEach(([a,b],i)=>{const per=rolePeriod(r,a);const tag=roleTag(a,b);S.push(sc({st:'archivo',h:tc(a),b:`<p>${b?esc(tc(gad(b))):''}${per?` · <b>${esc(per)}</b>`:''}</p><p class="tagl" style="--tg:${tag[1]}">${esc(tag[0])}</p>`,viz:'archivo',vizo:{r,i},src:'hv',kick:`Acto ${i+1} de ${r.e.length}`}))});
   if(r.ult)S.push(sc({st:'archivo',h:'Última escena registrada',b:`<p><b>${esc(r.ult[0])}</b>, ${esc(r.ult[1])} (${r.ult[2]}).</p>`,viz:'archivo',vizo:{r,i:-1},src:'hv'}));
  }else if(e.id==='exp'){
-  S.push(r.nc?sc({st:'archivo',h:'Consulta no realizada',b:`<p>${expHTML(r)}</p>`,viz:'icono',vizo:{icon:'idea'},src:'consulta'}):sc({st:'archivo',h:'Tres consultas, una respuesta',b:`<p>${expHTML(r)}</p>`,viz:'expediente',vizo:{r},src:'consulta'}));
+  if(!r.nc)S.push(sc({st:'archivo',h:'Tres consultas, una respuesta',b:`<p>${expHTML(r)}</p>`,viz:'expediente',vizo:{r},src:'consulta'}));
  }else{const R=rich(r);const RX=R&&R[e.id];const L=props(r,e.id)||[];const n=L.length;
   if(RX&&RX.open)RX.open.forEach(s=>S.push(sc({...s,b:paras(s.b)})));
   else S.push(sc({st:'indice',h:n?(n>=3?`${n} propuestas en este capítulo`:`Solo ${n} ${n===1?'propuesta':'propuestas'} en este tema`):'Este plan no incluye propuestas sobre el tema',b:n?(n<3?'<p>El plan no contiene más propuestas sobre este tema. Las vemos una por una: qué plantea, qué significa y cómo dice que lo haría.</p>':'<p>Las vemos una por una: qué plantea, qué significa y cómo dice que lo haría.</p>'):'<p>Revisamos el plan de trabajo completo inscrito en el CNE.</p>',viz:'indice',src:'plan'}));
@@ -471,7 +471,7 @@ function schedule(){clearTimeout(P.timer);$('pAuto').innerHTML=P.auto?`${svg('pa
 function openSheet(){const s=P.S[P.i],r=P.r;const pages=(s.p||[]).filter(Boolean);
  let type,doc,links='';
  if(s.src==='hv'){type='Hoja de vida';doc=`Hoja de vida de ${r.full} inscrita en el CNE`}
- else if(s.src==='consulta'){type='Consulta a registros públicos';doc='Antecedentes penales (Ministerio del Interior), obligaciones tributarias en firme (SRI) y pensiones alimenticias pendientes. Corte: 24 de noviembre de 2026.'}
+ else if(s.src==='consulta'){type='Consulta a registros públicos';doc=((window.CONS_SRC||{})[r.c.id]||{}).doc||'Antecedentes penales (Ministerio del Interior), obligaciones tributarias en firme (SRI) y pensiones alimenticias pendientes. Corte: 24 de noviembre de 2026.'}
  else{type=s.ctx?'Contexto de Tinta + plan de trabajo':(s.st==='problema'?'Diagnóstico del plan de trabajo':'Propuesta de gobierno');doc=`Plan de trabajo de ${r.short} (${r.org}) inscrito en el Consejo Nacional Electoral`;
   links=r.plan?(pages.length?pages.map(p=>`<a class="btn sm" href="${esc(r.plan)}#page=${p}" target="_blank" rel="noopener">${svg('doc')}<span>Abrir página ${p}</span></a>`).join(''):`<a class="btn sm" href="${esc(r.plan)}" target="_blank" rel="noopener">${svg('doc')}<span>Abrir el plan completo</span></a>`):'<p class="note">El documento no está disponible en línea.</p>'}
  $('sheetBody').innerHTML=`<p class="kick">${esc(type)}</p><h3>Ver fuente</h3><p>${esc(doc)}</p>${pages.length?`<p><b>Páginas:</b> ${pages.join(', ')} (numeración del PDF)</p>`:''}${s.ctx?'<p class="note">Las frases marcadas como «Contexto Tinta» son explicaciones nuestras para entender el tema; no forman parte del plan.</p>':''}<div class="slinks">${links}</div>`;

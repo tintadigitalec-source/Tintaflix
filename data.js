@@ -97,11 +97,11 @@ window.CITIES=[
 ["manta","Manta","Manabí",[
 ["CEVALLOS MACIAS JORGE JOSE","POR LA RAZON","MAGÍSTER EN GESTIÓN AMBIENTAL|ARQUITECTO","DOCENTE - UNIVERSIDAD LAICA ELOY ALFARO DE MANABÍ",""],
 ["ESTRADA BONILLA JAIME EDULFO","POR EL RESCATE DE LA CIUDAD","INGENIERO COMERCIAL","",""],
-["PICO ARTEAGA JOSE FERNANDO","SOMOS MANABAS","","CONCEJAL - GAD MUNICIPAL DEL CANTÓN MANTA",""],
-["SALCEDO LOOR HERNAN VLADIMIR","MOVIMIENTO ACCION DEMOCRATICA NACIONAL, ADN","MAGÍSTER EN ADMINISTRACIÓN DE EMPRESAS|INGENIERO COMERCIAL","DOCENTE - UNIVERSIDAD LAICA ELOY ALFARO DE MANABÍ",""],
+["PICO ARTEAGA JOSE FERNANDO","SOMOS MANABAS","MAGÍSTER EN DERECHO PROCESAL|MAGÍSTER EN DERECHO CONSTITUCIONAL|ESPECIALISTA EN DERECHO PROCESAL|ABOGADO DE LOS JUZGADOS Y TRIBUNALES DE LA REPÚBLICA|LICENCIADO EN CIENCIAS POLÍTICAS Y SOCIALES","CONCEJAL - GAD MUNICIPAL DEL CANTÓN MANTA",""],
+["SALCEDO LOOR HERNAN VLADIMIR","MOVIMIENTO ACCION DEMOCRATICA NACIONAL, ADN","MAGÍSTER EN ADMINISTRACIÓN DE EMPRESAS|MAGÍSTER EN ADMINISTRACIÓN DE EMPRESAS CON ESPECIALIDAD EN DIRECCIÓN DE PROYECTOS|INGENIERO COMERCIAL","DOCENTE - UNIVERSIDAD LAICA ELOY ALFARO DE MANABÍ|CONCEJAL URBANO - GAD MUNICIPAL DEL CANTÓN MANTA","p"],
 ["SUAREZ ESPINAR MICHAEL JOSUE","MOVIMIENTO CAMINANTES","","",""],
-["VALDIVIESO ZAMORA MARCIANA AUXILIADORA","MOVIMIENTO MEJOR CIUDAD","MAGÍSTER EN ADMINISTRACIÓN PÚBLICA|INGENIERA COMERCIAL","ALCALDE - GAD MUNICIPAL DEL CANTÓN MANTA",""],
-["VERA DELGADO BOSCO ADRIAN","POR EL COMÚN","MAGÍSTER EN CIENCIA POLÍTICA|LICENCIADO EN COMUNICACIÓN","SUBDIRECTOR DE GESTIÓN PATRIMONIAL - GAD MUNICIPAL DEL CANTÓN MANTA",""]]]
+["VALDIVIESO ZAMORA MARCIANA AUXILIADORA","MOVIMIENTO MEJOR CIUDAD","MAGÍSTER EN ADMINISTRACIÓN PÚBLICA MENCIÓN DESARROLLO INSTITUCIONAL|INGENIERA COMERCIAL","ALCALDE - GAD MUNICIPAL DEL CANTÓN MANTA|CONCEJAL URBANO - GAD MUNICIPAL DEL CANTÓN MANTA|ANALISTA COMERCIAL - CORPORACIÓN NACIONAL DE TELECOMUNICACIONES CNT EP",""],
+["VERA DELGADO BOSCO ADRIAN","POR EL COMÚN","MÁSTER UNIVERSITARIO EN CIENCIA POLÍTICA Y GESTIÓN PÚBLICA|MÁSTER UNIVERSITARIO EN COMUNICACIÓN CORPORATIVA|ABOGADO/A|LICENCIADO EN CIENCIAS DE LA COMUNICACIÓN MENCIÓN PUBLICIDAD Y MERCADOTECNIA","SUBDIRECTOR DE GESTIÓN PATRIMONIAL - GAD MUNICIPAL DEL CANTÓN MANTA|CONCEJAL URBANO - GAD MUNICIPAL DEL CANTÓN MANTA",""]]]
 ];
 /* Lista, nombre corto, organización y plan de trabajo (PDF del CNE alojado por PRIMICIAS), por ciudad y primer apellido */
 window.PLAN_BASE='https://primicias.s3.us-east-1.amazonaws.com/editorial/2026/gestio-diaria/octubre/especial-elecciones/landing/PLANES_DE_GOBIERNO/';
@@ -280,5 +280,6 @@ SUAREZ:["Plan cantonal de seguridad con un consejo renovado, un observatorio con
 ESTRADA:["Repotenciar el centro de monitoreo y la videovigilancia con IA por USD 1 millón (2027–2028): 150 puntos nuevos y 50 mejorados al 2028. Reconoce que el orden público es competencia del Gobierno central.","Pasos a desnivel en puntos críticos por USD 2 millones (2029–2030) y repavimentación de USD 4 millones al año, con meta de al menos 80 km rehabilitados al 2031.","Repotenciar las plantas El Ceibal y Colorado y el acueducto por USD 2 millones, con meta de 95% de cobertura real y continua al 2029, y USD 8 millones en redes nuevas de agua y alcantarillado en al menos 10 sectores.","Renovar la flota de recolección (USD 500.000, 2028), recuperar riberas de los ríos Manta, San Mateo y Cañas (USD 2 millones, sujeto a estudio) y rehabilitar el drenaje pluvial (USD 600.000)."],
 VALDIVIESO:["Observatorio de Seguridad Ciudadana con la academia, recuperar 33 áreas del Plan Cantonal de Seguridad y un Centro Municipal de Prevención y Tratamiento de Adicciones. Sin montos ni plazos en lo visible.","“Manta Camina”: corredores peatonales y parques lineales previstos en el PDOT 2035. Sin proyectos viales concretos.","Ampliar progresivamente agua y alcantarillado en sectores priorizados con la EPAM, el Gobierno y la cooperación, evaluar nuevas fuentes y crear un Fondo para la Protección del Agua. Sin metas de cobertura en lo visible.","“Manta Reverdece”, “Manta Animalista”, “Manta Recicla” con recicladores de base, “Manta la Limpiamos Todos” y “Manta Resiliente” con brigadas barriales. Metas y montos remitidos a anexos."]
 };
-/* Manta: no se hizo la consulta a registros públicos (antecedentes, SRI, pensiones) */
-window.NOCONS={manta:true};
+/* Manta: consulta a registros públicos tomada de Ecuador Decide (Grupo FARO); antecedentes consultados el 22/09/2026 (Ministerio del Interior) */
+window.NOCONS={};
+window.CONS_SRC={manta:{doc:'Datos de Ecuador Decide (Grupo FARO): antecedentes penales (Ministerio del Interior, consultado el 22 de septiembre de 2026), obligaciones tributarias en firme (SRI) y pensiones alimenticias pendientes.',fecha:'Datos de *Ecuador Decide*; antecedentes consultados el *22 de septiembre de 2026*.'}};

@@ -31,6 +31,7 @@
     pl: ['Plan de trabajo inscrito en el CNE (lectura de Tinta Digital)', ''],
     sen: ['Senescyt · registro público de títulos de educación superior (consulta por nombre o cédula)', 'https://www.senescyt.gob.ec/web/guest/consultas'],
     ctr: ['Contraloría General del Estado · declaraciones patrimoniales juradas (cargos públicos declarados)', 'https://www.contraloria.gob.ec/'],
+    ecd: ['Ecuador Decide (Grupo FARO) · perfiles de candidaturas a la Alcaldía de Manta', 'https://ecuador-decide.org/candidaturas/'],
     cne: ['CNE · Voto Informado: candidaturas a la Alcaldía de Manta 2026', 'https://votoinformado.cne.gob.ec/voto-informado/dignidad/140/4?nombre=ALCALDE&ambito=C&origen=inicio&provincia=13&canton=450'],
     ecq: ['Ecuador Chequea · «Debate por la Alcaldía de Manta: verificamos 13 afirmaciones» (25 de noviembre de 2026)', 'https://ecuadorchequea.com/debate-alcaldia-manta-ciertas-imprecisas-enganosa-inverificables/'],
     exp: ['Expreso · «Manta: ocho aspirantes buscan la Alcaldía en las próximas elecciones seccionales» (20 de agosto de 2026)', 'https://www.expreso.ec/politica/manta-ocho-aspirantes-buscan-alcaldia-proximas-elecciones-seccionales-293036.html'],
@@ -97,9 +98,9 @@
   /* ===================== FERNANDO PICO · manta|2 ===================== */
   {
     const s = 'pico'; NOM = 'Fernando Pico';
-    B('manta|2|origen', 'm21', CH1, ['hv', 'sen'], [
-      { ch: 'a', fu: ['hv', 'sen'], m: [foto(Dc(s) + 'retrato.webp', 150, -50, 340, -2)], ty: 520,
-        tx: { kk: K1, h: 'Sin títulos registrados', b: 'José Fernando *Pico Arteaga*. No registra títulos de tercer ni cuarto nivel.' } }
+    B('manta|2|origen', 'm21', CH1, ['hv', 'ecd'], [
+      { ch: 'a', fu: ['hv', 'ecd'], m: [foto(Dc(s) + 'retrato.webp', 150, -50, 340, -2)], ty: 520,
+        tx: { kk: K1, h: 'El abogado', b: 'José Fernando *Pico Arteaga*. Abogado y licenciado en Ciencias Políticas, con maestrías en Derecho Procesal y Derecho *Constitucional*.' } }
     ]);
     B('manta|2|tray', 'm22', CH2, ['hv', 'ctr', 'eld2', 'ecq'], [
       { ch: 'a', fu: ['hv', 'ctr', 'eld2'], m: [card('Concejo Municipal de Manta', 'Concejal · 2014–2019', 0, 40, 440, -2)],
@@ -111,7 +112,7 @@
         tx: { kk: K3, h: 'Listas 1-8-61-63', b: 'Llega con *Somos Manabas*.' } },
       { ch: 'a', fu: ['pl', 'ecq'], ty: 380, m: [wd('Agua 24/7', 130, -2)],
         tx: { b: 'Es su proyecto prioritario. Su plan no asigna costos a ningún proyecto ni fija una meta de horas de *servicio*.' }, n: 'Agua veinticuatro siete. Es su proyecto prioritario. Su plan no asigna costos a ningún proyecto ni fija una meta de horas de servicio.' },
-      reg(['hv', 'sen'], 'No registra', 'Concejal de Manta')
+      reg(['hv', 'ecd'], 'Abogado · magíster', 'Concejal de Manta')
     ]);
   }
 
@@ -120,7 +121,7 @@
     const s = 'salcedo'; NOM = 'Hernán Salcedo';
     B('manta|3|origen', 'm31', CH1, ['hv', 'sen', 'ctr'], [
       { ch: 'a', fu: ['hv', 'sen'], m: [foto(Dc(s) + 'retrato.webp', 150, -50, 340, -2)], ty: 520,
-        tx: { kk: K1, h: 'El ingeniero comercial', b: 'Hernán Vladimir *Salcedo Loor*. Ingeniero comercial y magíster en Administración de Empresas.' } },
+        tx: { kk: K1, h: 'El ingeniero comercial', b: 'Hernán Vladimir *Salcedo Loor*. Ingeniero comercial, con dos maestrías en Administración de *Empresas*.' } },
       { ch: 'a', fu: ['hv', 'ctr'], m: [foto(Dc(s) + 'jovenes.webp', 60, 0, 540, 1.5)],
         tx: { h: 'En las aulas', b: 'Su último cargo registrado es de docente en la Universidad Laica Eloy *Alfaro*.' } }
     ]);
@@ -188,7 +189,7 @@
     const s = 'vera'; NOM = 'Bosco Vera';
     B('manta|6|origen', 'm61', CH1, ['hv', 'sen'], [
       { ch: 'a', fu: ['hv', 'sen'], m: [foto(Dc(s) + 'retrato.webp', 150, -50, 340, -2)], ty: 520,
-        tx: { kk: K1, h: 'El comunicador', b: 'Bosco Adrián *Vera Delgado*. Licenciado en Comunicación y magíster en Ciencia Política.' } }
+        tx: { kk: K1, h: 'El comunicador', b: 'Bosco Adrián *Vera Delgado*. Abogado y licenciado en Comunicación, con maestrías en Ciencia Política y en Comunicación *Corporativa*.' } }
     ]);
     B('manta|6|tray', 'm62', CH2, ['hv', 'ctr', 'eld', 'ecq'], [
       { ch: 'a', fu: ['hv', 'ctr', 'eld'], m: [card('Municipio de Manta', 'Subdirector de Gestión Patrimonial · exconcejal', 0, 40, 520, -2)],
@@ -200,7 +201,7 @@
         tx: { kk: K3, h: 'Listas 2-17', b: 'Llega con la alianza *Por el Común*.' } },
       { ch: 'a', fu: ['pl', 'ecq'], ty: 380, m: [dt('61,86%', 190)],
         tx: { h: 'de agua que se pierde', b: 'Propone bajarla a 50–55 % en tres años; su plan tiene 10 *páginas*.' }, n: 'Sesenta y uno coma ochenta y seis por ciento de agua que se pierde: propone bajarla a entre cincuenta y cincuenta y cinco por ciento en tres años; su plan tiene diez páginas.' },
-      reg(['hv', 'sen'], 'Lic. en Comunicación · magíster', 'Subdirector (Municipio)')
+      reg(['hv', 'ecd'], 'Abogado · Lic. en Comunicación · máster', 'Subdirector (Municipio)')
     ]);
   }
 })();
